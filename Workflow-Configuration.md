@@ -12,7 +12,9 @@ To add a status, select the "Add New Status" link in the top left corner.
 
 When adding a status, the "Short Description" is required, and you may also add a "Long Description" and identify if the status is the first or "Initial Status" in the process workflow.
 
+# Edit a Status
 
+Double click on a status to display the workflow options for the status. 
 
 
 
