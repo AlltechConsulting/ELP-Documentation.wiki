@@ -1,6 +1,6 @@
 # Types of Input Forms
-* [Single Page](#Single-Page)
-* [Multi-Step Form](#Multi-Step-Form)
+* [[Single Page|Form Types#Single-Page]]
+* [[Multi-Step Form|Form Types#Multi-Step-Form]]
 
 ## Single Page
 Single Page Forms
