@@ -1,9 +1,9 @@
 # Contents
-* [Types of Input Forms](#Types-of-Input-Forms)
-  * [Single Page Form](#Single-Page-Form)
-  * [Multi-Step Form](#Multi-Step-Form)
-* [Form Sections](#Form-Sections)
-* [Fields](#Fields)
+* [Types of Input Forms](#types-of-input-forms)
+  * [Single Page Form](#single-page-form)
+  * [Multi-Step Form](#multi-step-form)
+* [Form Sections](#form-sections)
+* [Fields](#fields)
 
 ## Types of Input Forms
 There are two different types of input forms in ELP (Single Page and Multi-Step Forms).
@@ -16,6 +16,6 @@ Single page forms allow for a one page of inputs to be entered by the user.
 Multi-Step forms allow for the configuration of forms that with multiple numbered steps. Common use cases for multi-step forms are wizards or other step by step forms. 
 
 ## Form Sections
-Input Forms are composed of form sections. Form Sections are used as a way of grouping [[fields|Fields] together on a form.
+Input Forms are composed of form sections. Form Sections are used as a way of grouping [[fields|Fields]] together on a form.
 
 ## Fields
