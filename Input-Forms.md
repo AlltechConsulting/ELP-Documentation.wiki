@@ -14,8 +14,11 @@ Single page forms allow for a one page of inputs to be entered by the user.
 
 ### Multi-Step Form
 Multi-Step forms allow for the configuration of forms that with multiple numbered steps. Common use cases for multi-step forms are wizards or other step by step forms. 
+![Multi Step Form](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Forms/MultiStepForm.png)
 
 ## Form Sections
 Input Forms are composed of form sections. Form Sections are used as a way of grouping [[fields|Fields]] together on a form.
 
 ## Fields
+Fields are the method of input for users of the system.
+_[More information on Fields](Fields)_
