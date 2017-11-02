@@ -22,10 +22,5 @@ Double click on a status to display the workflow options for the status. The lef
 
 The states are substatuses that can be used to further breakdown the status workflow and security matrices of the process. When adding or editing a state, the "Name" is required and a "Description" is optional. You may also "Modify the Output Order" of the state, to indicate on which branch the state should be ordered in the workflow.
 
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Workflow%20State.png)
 
-
-
-
-
-
-Each status may contain one or more substatus (also known as a state), and each 
