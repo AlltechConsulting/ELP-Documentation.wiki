@@ -20,7 +20,9 @@ Double click on a status to display the workflow options for the status. The lef
 
 # Workflow State
 
-The states are substatuses that can be used to further breakdown the status workflow and security matrices of the process.
+The states are substatuses that can be used to further breakdown the status workflow and security matrices of the process. When adding or editing a state, the "Name" is required and a "Description" is optional. You may also "Modify the Output Order" of the state, to indicate on which branch the state should be ordered in the workflow.
+
+
 
 
 
