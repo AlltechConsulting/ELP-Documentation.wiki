@@ -1,1 +1,1 @@
-Powered by [Alltech Consulting](http://www.alltechconsulting.com)
+[Enterprise Lifecycle Platform](http://www.elp.cloud) is developed by [Alltech Consulting](http://www.alltechconsulting.com)
