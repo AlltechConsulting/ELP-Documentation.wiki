@@ -6,7 +6,7 @@ Each ELP process may contain one or more statuses in a workflow configuration. T
 
 To add a status, select the "Add New Status" link in the top left corner. 
 
-https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Add%20New%20Status.jpg
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Add%20New%20Status.jpg)
 
 
 
