@@ -16,6 +16,14 @@ When adding a status, the "Short Description" is required, and you may also add 
 
 Double click on a status to display the workflow options for the status. The left bar displays the workflow options that can be dropped into the status workflow.
 
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Edit%20Status.jpg)
+
+# Workflow State
+
+The states are substatuses that can be used to further breakdown the status workflow and security matrices of the process.
+
+
+
 
 
 Each status may contain one or more substatus (also known as a state), and each 
