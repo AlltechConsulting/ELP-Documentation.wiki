@@ -1,1 +1,9 @@
 # Workflow Configuration
+
+# Add a Status
+
+Each ELP process may contain one or more statuses in a workflow configuration. The "Process Status Flow" strip across the top of the "Workflow" page displays all statuses included in the process. To add a status, select the "Add New Status" link in the top left corner. 
+
+
+
+Each status may contain one or more substatus (also known as a state), and each 
