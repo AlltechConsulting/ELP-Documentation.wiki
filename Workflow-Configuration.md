@@ -1,4 +1,4 @@
-# Contents
+## Contents
 * [[Add a Status]]
 * [Edit a Status](#edit-a-status)
 
