@@ -1,4 +1,4 @@
-Form Sections are a method of grouping [fields] on [[input forms|input forms]].
+Form Sections are a method of grouping [[fields]] on [[input forms|input forms]].
 
 * [Types of Form Sections](#types-of-form-sections)
   * [Standard Form Section](#standard-form-section)
