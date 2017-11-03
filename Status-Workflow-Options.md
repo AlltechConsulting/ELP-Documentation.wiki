@@ -5,7 +5,7 @@
 | [[Message]]                       | [[Process Action]]                | [[System Action]]               |
 | [[Set Data]]                      | [[Calculate]]                     | [[Create PDF]]                  | 
 | [[Send Email]]                    | [[Validate]]                      | [[Assign Claim]]                |
-| [[Copy]]                          | [[Goto State]]                    | [[Goto]]                        |
+| [[Copy]]                          | [[Goto State]]                    | [[Go To]]                        |
 | [[Status Change]]                 | [[Book and Unbook]]               | [[Import XLSX]]                 |
     
 
