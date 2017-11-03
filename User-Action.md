@@ -4,20 +4,21 @@ User Actions are those actions that are triggered by system users, and may also 
 
 ![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/edit%20user%20action.png)
 
-When editing the settings of a user action button, the configurator may edit the following features:
+When editing the settings of a user action button, you may edit the following features:
 * Button Name
 * Button Label (may be different from button name)
 * Description of button
-* Ability to have user confirm the button action and set message for user confirmation
+* Ability to force the user to confirm the button action 
+* If forcing the user confirmation, you are able to set the message for the user confirmation
 * Header Label of user action when opened in a modal window
-* Ability to set form validations for user action buttons 
+* Ability to set form validations for user action buttons (requires you to make the condition first)
 * Ability to pin the button to a specific form and section on the form
 * Ability to pin the button in a specific order on the form section
-* Ability to add comments with the user action 
-* Ability to add attachment with the user action
+* Ability to add and require comments with the user action 
+* Ability to add and require an attachment with the user action
 * Ability to save the comment and document even if the user action does not result in a state change
 * Ability to allow past dating of the user action 
 * Ability to allow future dating of the user action
 * Ability to show time input for the backdate
 * Ability to set the permissions on who may backdate the user action
-* Ability to set permissions on who may click and who may see the user action button
+* Ability to set "User Action Permissions" on which roles may click and view the user action button
