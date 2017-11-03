@@ -1,4 +1,7 @@
 * [[Documentation Home|Home]]
   * [[Form Design]]
+    * [[Input Forms]]
+      * [[Form Sections]]
+      * [[Fields]]
   * [[Workflow Configuration]]
-* [[Tutorials|Tutorials]]
+* [[Tutorials]]
