@@ -1,5 +1,3 @@
-# Add a Status
-
 To add a status, select the "Add New Status" link in the top left corner. 
 
 ![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Add%20New%20Status.jpg)
