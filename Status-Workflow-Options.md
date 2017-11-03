@@ -14,7 +14,7 @@ When updating a status workflow, there are several drag and drop options to iden
 
 See the contents section above for links to an explanation of each status workflow option.
 
-https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/unacceptable%20workflow%20step.png
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/unacceptable%20workflow%20step.png)
 
 
 # Acceptable Order of Workflow Icons
