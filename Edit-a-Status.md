@@ -1,5 +1,5 @@
-# Contents
-* [Status Workflow Options](#status-workflow-options)
+## Contents
+* [[Status Workflow Options]]
 
 Double click on a status to display the workflow options for the status. The left bar displays the workflow options that can be dropped into the status workflow.
 

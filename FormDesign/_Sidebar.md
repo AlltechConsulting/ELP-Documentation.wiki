@@ -3,3 +3,4 @@
     * [[Input Forms]]
       * [[Form Sections]]
       * [[Fields]]
+  * [[Workflow Configuration]]
