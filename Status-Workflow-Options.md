@@ -1,7 +1,8 @@
 # Contents
-* [Workflow State](#workflow-state)
-* [User Action](#user-action)
-* [Condition](#condition)
+|  Workflow Option                  |  Workflow Option             |
+| --------------------------------- | :-------------------------   |
+| [Workflow State](#workflow-state) | [User Action](#user-action)  |
+| [Condition](#condition)           |   
 * [Message](#message)
 * [Process Action](#process-action)
 * [System Action](#system-action)
