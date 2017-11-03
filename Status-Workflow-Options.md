@@ -1,7 +1,7 @@
 # Contents
 |  Workflow Option                  |  Workflow Option                  |  Workflow Option                |
 | --------------------------------- | :-------------------------        |:----------------------          |
-| [Workflow State](#workflow-state) | [User Action](#user-action)       | [Condition](#condition)         |
+| [[Workflow State]]                | [User Action](#user-action)       | [Condition](#condition)         |
 | [Message](#message)               | [Process Action](#process-action) | [System Action](#system-action) |
 | [Set Data](#set-data)             | [Calculate](#calculate)           | [Create PDF](#create-pdf)       | 
 | [Send Email](#send-email)         | [Validate](#validate)             | [Assign Claim](#assign-claim)   |
