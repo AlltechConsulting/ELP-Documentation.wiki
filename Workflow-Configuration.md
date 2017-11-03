@@ -1,6 +1,6 @@
 ## Contents
 * [[Add a Status]]
-* [Edit a Status](#edit-a-status)
+* [[Edit a Status]]
 
 # Workflow Configuration
 
