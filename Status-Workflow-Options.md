@@ -6,7 +6,7 @@
 * [Process Action](#process-action)
 * [System Action](#system-action)
 * [Set Data](#set-data)
-* [Calculate}(#calculate)
+* [Calculate](#calculate)
 * [Create PDF](#create-pdf)
 * [Send Email](#send-email)
 * [Validate](#validate)
