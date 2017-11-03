@@ -1,8 +1,7 @@
 Form Sections are a method of grouping [[fields]] on [[input forms|input forms]].
 <!-- TOC -->
 
-<!-- TOC -->
-
+- [Configuring a Form Section](#configuring-a-form-section)
 - [Types of Form Sections](#types-of-form-sections)
     - [Standard Form Section](#standard-form-section)
     - [List Form Section](#list-form-section)
@@ -14,15 +13,15 @@ Form Sections are a method of grouping [[fields]] on [[input forms|input forms]]
 
 # Configuring a Form Section
 ![](https://github.com/AlltechConsulting/ELP-Documentation/raw/master/images/Forms/FormSectionAnnotated.png)
-1. Form Section Title -
-2. Display Type - 
-3. Display Condition -
-4. Add Field -
-5. Delete Form Section -
-6. Move Form Section -
-7. Section Readonly Condition - 
-8. Section Security Matrix -
-9. Move to Another Form or Step -   
+1. Form Section Title - Allows for the title of the form section to be set.
+2. Display Type - Allows for the toggling between [Panel Display](#panel-display) and [Inline Display](#inline-display).
+3. Display Condition - Allows for the selection of the [Condition](Condition) that controls when the section will be shown or hidden. 
+4. Add Field - This button creates a new [field](field) that will be added to the form section.
+5. Delete Form Section - This button allows you to delete the entire form section.
+6. Move Form Section - Allows you to drag the form section between different places on the form.
+7. Section Readonly Condition -Allows for the selection of the [Condition](Condition) that controls when the section will be read-only.  
+8. Section Security Matrix -Allows for the selection of the [[Security Matrix]] that controls when the section will be shown or hidden. 
+9. Move to Another Form or Step - Allows you to move the form section to another step in the form or to another form.
 # Types of Form Sections
 ## Standard Form Section
 Standard form sections allow for the grouping of [fields](fields) together inside a section. 
