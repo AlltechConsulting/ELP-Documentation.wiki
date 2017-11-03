@@ -9,14 +9,6 @@ Each ELP process may contain one or more statuses in a workflow configuration. T
 See the "Add a Status" section for adding a new status.  
 See the "Edit a Status" section to edit an existing status workflow.
 
-
-
-# Edit a Status
-
-Double click on a status to display the workflow options for the status. The left bar displays the workflow options that can be dropped into the status workflow.
-
-![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Edit%20Status.jpg)
-
 # Workflow State
 
 States are substatuses that can be used to further breakdown the workflow of each status and the security permissions of the process. When adding or editing a state, the "Name" is required and a "Description" is optional. You may also "Modify the Output Order" of the state, to indicate on which branch the state should be ordered in the workflow.
