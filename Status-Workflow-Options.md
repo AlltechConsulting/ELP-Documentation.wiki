@@ -1,4 +1,30 @@
+# Contents
+* [Workflow State](#workflow-state)
+* [User Action](#user-action)
+* [Condition](#condition)
+* [Message](#message)
+* [Process Action](#process-action)
+* [System Action](#system-action)
+* [Set Data](#set-data)
+* [Calculate}(#calculate)
+* [Create PDF](#create-pdf)
+* [Send Email](#send-email)
+* [Validate](#validate)
+* [Copy Process](#copy-process)
+* [Assign Claim](#assign-claim)
+* [Go To](#go-to)
+* [Goto State](#goto-state)
+* [Status Change](#status-change)
+* [Book](#book)
+* [Unbook](#unbook)
 
+When updating a status workflow, there are several drag and drop options to identify the flow of actions for the status. There is a specific order for the workflow options, as identified below. When dragging a new icon into the workflow, the system will indicate that the icon order is unacceptable by displaying a red bar beneath the existing icon. 
+
+# Acceptable Order of Workflow Icons
+
+
+
+See the contents section above for links to an explanation of each status workflow option.
 
 # Workflow State
 
