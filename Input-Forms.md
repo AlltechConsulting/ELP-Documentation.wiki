@@ -24,4 +24,6 @@ Input Forms are composed of form sections. Form Sections are used as a way of gr
 
 ## Fields
 Fields are the method of input for users of the system.
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Forms/Fields/TextboxField.png)
+
 _[More information on Fields](Fields)_
