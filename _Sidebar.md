@@ -4,4 +4,7 @@
       * [[Form Sections]]
       * [[Fields]]
   * [[Workflow Configuration]]
+    * [[Add a Status]]
+    * [[Edit a Status]]
+      * [[Status Workflow Options]]
 * [[Tutorials]]
