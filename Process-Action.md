@@ -1,0 +1,1 @@
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/process%20action.jpg)
