@@ -1,5 +1,7 @@
 # Workflow Configuration
 
+[[Status]]
+
 # Add a Status
 
 Each ELP process may contain one or more statuses in a workflow configuration. The "Process Status Flow" strip across the top of the "Workflow" page displays all statuses included in the process. The arrows on the statuses display the relationship between statuses and which statuses may be reached from each status.
