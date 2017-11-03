@@ -17,7 +17,10 @@ Multi-Step forms allow for the configuration of forms that with multiple numbere
 ![Multi Step Form](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Forms/MultiStepForm.png)
 
 ## Form Sections
-Input Forms are composed of form sections. Form Sections are used as a way of grouping [[fields|Fields]] together on a form. Different types of form sections include standard sections and list sections. Form Sections also have options for how they will be displayed. _[[More information on Form Sections|Form Sections]]_
+Input Forms are composed of form sections. Form Sections are used as a way of grouping [[fields|Fields]] together on a form. Different types of form sections include standard sections and list sections. Form Sections also have options for how they will be displayed.
+
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Forms/StandardFormSection.png)
+ _[[More information on Form Sections|Form Sections]]_
 
 ## Fields
 Fields are the method of input for users of the system.
