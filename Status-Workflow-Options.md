@@ -6,8 +6,7 @@
 | [Set Data](#set-data)             | [Calculate](#calculate)           | [Create PDF](#create-pdf)       | 
 | [Send Email](#send-email)         | [Validate](#validate)             | [Assign Claim](#assign-claim)   |
 | [Copy](#copy)                     | [Goto State](#goto-state)         | [Goto](#goto)                   |
-| [Status Change](#status-change)   | [Book](#book)                     | [Unbook](#unbook)               | 
-| [Import XLSX](#import-xlsx)       |
+| [Status Change](#status-change)   | [Book and Unbook](#book)          | Import XLSX](#import-xlsx)      |
 
 
 When updating a status workflow, there are several drag and drop options to identify the flow of actions for the status. There is a specific order for the workflow options, as identified below. When dragging a new icon into the workflow, the system will indicate that the icon order is unacceptable by displaying a red bar beneath the existing icon. 
