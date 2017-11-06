@@ -6,7 +6,7 @@ The Set Data block can also be used to clear data. For example, if you configure
 
 https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Set%20Data.png
 
-When adding a Set Data workflow block, you will identify if the operation is to set or clear data. If it is to set data, then you must identify if it is setting a single field or a field in a list. If adding a single field, you will drag and drop the "Source" and "Destination" in the workflow block. If adding a list field, you may set any of the list items by identifying the "Source" and "Destination". The source may be another form field, or it may be another data type, such as a calculation, a variable, a code value, or a constant. 
+When adding a Set Data workflow block, you will identify if the operation is to set or to clear data. If it is to set data, then you must identify if it is setting a single field or a field in a list. If adding a single field, you will drag and drop the "Source" and "Destination" in the workflow block. If adding a list field, you may set any of the list items by identifying the "Source" and "Destination". The source may be another form field, or it may be another data type, such as a calculation, a variable, a code value, or a constant. 
 
 When clearing data, you will identify if the operation is to clear a process, a form, a form list, a form field, a process list, or a process variable. After selecting the subtype to be cleared, the system will provide all the possibilities for that sub type in the "Operation" dropdown.  
 
