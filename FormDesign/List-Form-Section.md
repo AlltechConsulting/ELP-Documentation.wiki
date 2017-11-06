@@ -1,5 +1,5 @@
 # Configuring a List Form Section
-The list [[form section]] has a number of options that can be set when configuring it.
+The list [[form section|form sections]] has a number of options that can be set when configuring it.
 
 ![](https://github.com/AlltechConsulting/ELP-Documentation/raw/master/images/Forms/FormSectionListEdit.png)
 
