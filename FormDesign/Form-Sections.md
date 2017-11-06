@@ -16,7 +16,7 @@ Form Sections are a method of grouping [[fields]] on [[input forms|input forms]]
 1. Form Section Title - Allows for the title of the form section to be set.
 2. Display Type - Allows for the toggling between [Panel Display](#panel-display) and [Inline Display](#inline-display).
 3. Display Condition - Allows for the selection of the [Condition](Condition) that controls when the section will be shown or hidden. 
-4. Add Field - This button creates a new [field](field) that will be added to the form section.
+4. Add Field - This button creates a new [fields](field) that will be added to the form section.
 5. Delete Form Section - This button allows you to delete the entire form section.
 6. Move Form Section - Allows you to drag the form section between different places on the form.
 7. Section Readonly Condition -Allows for the selection of the [Condition](Condition) that controls when the section will be read-only.  
