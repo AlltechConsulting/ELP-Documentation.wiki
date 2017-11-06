@@ -30,6 +30,9 @@ Standard form sections allow for the grouping of [fields](fields) together insid
 ## List Form Section
 List sections allow for the creation of sections of fields that can have multiple rows of data added to them.
 
+![](https://github.com/AlltechConsulting/ELP-Documentation/raw/master/images/Forms/FormSectionListPreview.png)
+
+_[[More information on configuring a List Form Section| List Form Section]]_
 # Display Options
 ## Panel Display
 The panel display option wraps the form section in a collapseable panel.
