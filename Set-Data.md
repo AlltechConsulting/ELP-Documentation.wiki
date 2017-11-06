@@ -4,7 +4,7 @@ The Set Data workflow block allows you to set values to certain form fields or v
 
 The Set Data block can also be used to clear data. For example, if you configure different form sections to display based on the answer to a radio button question, you can also configure the system to clear the form sections if the radio button question is changed. 
 
-https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Set%20Data.png
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Set%20Data.png)
 
 When adding a Set Data workflow block, you will identify if the operation is to set or to clear data. If it is to set data, then you must identify if it is setting a single field or a field in a list. If adding a single field, you will drag and drop the "Source" and "Destination" in the workflow block. If adding a list field, you may set any of the list items by identifying the "Source" and "Destination". The source may be another form field, or it may be another data type, such as a calculation, a variable, a code value, or a constant. 
 
