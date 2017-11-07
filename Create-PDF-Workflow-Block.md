@@ -2,7 +2,7 @@
 
 The create pdf workflow block is used where the system should generate a pdf.  
 
-https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Edit%20Create%20pdf.png
+![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Edit%20Create%20pdf.png)
 
 When adding a "Create PDF" workflow block, the "Name" is required and the "Description" is optional. 
 
