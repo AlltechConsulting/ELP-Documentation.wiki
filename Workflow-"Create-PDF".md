@@ -1,1 +1,0 @@
-![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/create%20pdf.jpg)

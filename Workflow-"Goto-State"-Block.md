@@ -1,1 +1,0 @@
-![](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/goto%20state.jpg)
