@@ -19,4 +19,4 @@ The dotted rectangle is a location where the generated pdf will be saved. For ex
 Last, the system provides the option to combine multiple sources of documents together to generate a pdf. The "Add PDF Section" 
 
 
-
+COME BACK
