@@ -65,18 +65,28 @@ The calculation field type displays a textbox that allows
 #### Settings
 * Calculation - Allows for the selection of the calculation that will be used by the field.
 ## Checkbox
+The checkbox field is displayed as a checkbox for the user to select.
 ## Claim Group
+
 ## Currency
+The currency field type allows the user to use a currency type.
 ## Custom Button
 ## Custom Div
 ## Date
+The date field type shows a date picker for the field.
 ## Document Upload
+
 ## Dropdown
+The dropdown field allows for the selection of a [Code Group] for a drop down.
 ## Email Address
+The email address field type is used to set the email address for an email address.
 ## Feature
+The [[feature]] field type is used to set the field type.
 ## Gis Query Grid
+The [[Gis Query Grid]] allows you select a gis query grid for the field.
 ## Gis Workflow
 ## Label
+The label field type allows for the selection of a label for the field.
 ## Location
 ## Map
 ## Map Function
@@ -84,11 +94,17 @@ The calculation field type displays a textbox that allows
 ## Multi-Select Status
 ## Number
 ## Payment
+The payment type allows for the selection of a [[Payment Configuration]].
 ## Precentage
+The precentage field type displays the field as a precentage.
 ## Phone Number
+The phone number field type displays the field as a phone number.
 ## Process Action Button
+The process action field type allows for the selection of a [[Process Action]] for the field.
 ## Process Type
+The process type field type allows for the selection of a [[Process Type]] for the field.
 ## Radio Button
+The radio button type allows for the selection of a [[Code Group]] for the field.
 ## Review Group
 ## Rich Text
 ## Scheduled Resource
