@@ -106,7 +106,9 @@ The process type field type allows for the selection of a [[Process Type]] for t
 ## Radio Button
 The radio button type allows for the selection of a [[Code Group]] for the field.
 ## Review Group
+The review type allows for the selection of a [[Review]] for the field.
 ## Rich Text
+The Rich Text field type allows for the selection of a [[Rich Text]] for the field.
 ## Scheduled Resource
 ## State
 ## Static Document
