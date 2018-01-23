@@ -1,0 +1,3 @@
+Internal users may create and customize the public-facing webpages without the need for IT resources. Authorized users may add text, tables, pictures, hyperlinks, videos, and more to without the need for HTML.  ELP’s editing tools are intuitive and familiar; designed to resemble MS Word editor features.   
+
+![Static Page](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/static%20page%20management.png)
