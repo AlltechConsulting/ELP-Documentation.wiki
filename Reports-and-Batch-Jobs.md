@@ -1,0 +1,2 @@
+ELP contains drag and drop object query settings to simplify the addition and modification of queries for data searches, dashboards, and reports. ELP may be configured for pre-defined or ad hoc reports and provides data exports in Excel and PDF file formats. ELP also contains a RESTful API to transfer data between your enterprise applications.
+![Object Queries](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/object%20queries.png)
