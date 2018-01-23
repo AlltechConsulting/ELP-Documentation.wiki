@@ -6,4 +6,4 @@ The second screenshot displays the corresponding “execution” view of the das
 ![Dashboard Configuration](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/dashboard%20config.png)
 
 **Execution View of Dashboards:**
-![Dashboard Execution](
+![Dashboard Execution](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/dashboard%20execute.png)
