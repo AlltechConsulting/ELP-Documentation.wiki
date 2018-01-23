@@ -8,7 +8,7 @@
 * [[Security Permissions|Security Permissions]]
 * [[Dashboard Configuration|Dashboard Configuration]]
 * [[Customizing Email Notifications|Customizing Email Notifications]]
-* [[Reports and Batch Jobs|Reports and Batch Jobs]]
+* [[Custom and Ad Hoc Reports|Custom and Ad Hoc Reports]]
 * [[Data Visualization|Data Visualization]]
 * [[Static Webpage Management|Static Webpage Management]]
 * [[Extensible API Components|Extensible API Components]]
