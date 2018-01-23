@@ -3,3 +3,7 @@ ELP may be configured to display dashboards (grids) of data relevant to each sys
 The second screenshot displays the corresponding “execution” view of the dashboard grids with the configured columns and example data. The grids may be expanded or collapsed for convenience.
 
 **Configuration View of Dashboards:**
+![Dashboard Configuration](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/dashboard%20config.png)
+
+**Execution View of Dashboards:**
+![Dashboard Execution](
