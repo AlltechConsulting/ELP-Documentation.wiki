@@ -1,0 +1,2 @@
+ELP supports binding business process data to PDF documents.  PDF documents are pre-configured with “Acro-Fields” (textboxes and checkboxes), and then uploaded in ELP.  The ELP Tree View exposes business process data that can be dragged and dropped directly on the PDF template.  The types of data include form fields, variables, calculations, and conditions.  Updated PDF templates can be uploaded and ELP will preserve the old bindings making it very easy to manage changes to your organization’s documents.
+
