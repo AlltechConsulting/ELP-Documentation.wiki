@@ -1,0 +1,3 @@
+Users may track real-time data on customizable dashboards with charts, graphs, and other data visualization tools. ELP includes a variety of visualization tools to display and review business data and view your tasks, priorities, and due dates. Administrators may also follow their team’s progress and track the overall efficiency of their business to drive improvements.
+
+![Data Visualization](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/Data%20Visualization.png)
