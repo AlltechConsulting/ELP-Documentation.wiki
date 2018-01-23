@@ -1,0 +1,3 @@
+ELP can be configured to send user email notifications at any point in a workflow, as displayed in the workflow screenshot above. Notifications are customizable, providing the ability to attach documents to the email, include hyperlinks, and change font details with MS Word editor options (such as bold, italicize, etc.).
+
+![Customizing Emails](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/email%20notification%20designer.png)
