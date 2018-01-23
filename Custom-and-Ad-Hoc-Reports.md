@@ -1,3 +1,3 @@
-ELP contains drag and drop object query settings to simplify the addition and modification of queries for data searches and reports. ELP may be configured for pre-defined or ad hoc reports and provides data exports in Excel and PDF file formats. 
+ELP's flexible data reporting infrastructure allows for customized and ad hoc reporting.  Our data export feature allows report data to be viewed as HTML and exported to Microsoft Excel.  ELP also has built-in support for custom reports by leveraging popular reporting solution formats that include Microsoft’s SQL Server Reporting Services (RLDC format), SAP’s Crystal Reports and others.  The custom reports can be exported to PDF, Microsoft Word, Microsoft Excel, and image formats. 
 
 ![Object Queries](https://github.com/AlltechConsulting/ELP-Documentation/blob/master/images/object%20queries.png)
